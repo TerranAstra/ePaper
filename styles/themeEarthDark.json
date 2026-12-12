@@ -1,0 +1,16 @@
+{
+  "name": "Earth Dark",
+  "version": "2026.1212.1350",
+  "note": "Defines the var(--*) names used by styl*.json. Dark base, earth tones. Apps ship a copy as default, then check here JIT.",
+  "colors": {
+    "background-color":       "#1A1714",
+    "surface-color":          "#24201B",
+    "border-color":           "#3A332B",
+    "primary-text-color":     "#EDE6DA",
+    "secondary-text-color":   "#B8AC98",
+    "accent-color":           "#C2703D",
+    "accent-alt-color":       "#7A8B5A",
+    "error-color":            "#C4553A",
+    "error-background-color": "#3A1E18"
+  }
+}
