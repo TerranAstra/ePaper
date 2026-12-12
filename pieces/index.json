@@ -1,0 +1,8 @@
+{
+  "version": "2026.1212.1430",
+  "pieces": [
+    { "id": "hello",       "title": "Hello",       "summary": "Echo + stardate. Proves the pipe works.",        "version": "2026.1212.1430" },
+    { "id": "weights",     "title": "Weights",     "summary": "−20…+20 → what it means (Jeff's scale).",        "version": "2026.1212.1430" },
+    { "id": "hdi-explain", "title": "HDI Explain", "summary": "Paste a GUID → 8 blocks, dimension, v8 check.", "version": "2026.1212.1430" }
+  ]
+}
